@@ -47,11 +47,9 @@ class userinput():
                 self.number.append(self.numbersint)
                 
 
-                self.choice = input ("if you'd like to make the calculation type 'yes' if you would like to continue adding to operation type 'continue': ")
+                self.choice = input ("to make calculation type 'yes' or type 'continue' to keep adding to equation : ")
 
                 if self.choice == "yes":
-
-                    
 
                     break
 
@@ -69,32 +67,15 @@ class userinput():
 
                         self.number.append(self.numbersint)
 
-                        operationpick = input ("pick an operator (+.-.,/,%): ")
+                        self.choice = input ("to make calculation type 'yes' or type 'continue' to keep adding to equation : ")
 
-                        self.operation.append(operationpick)
-                        
-                        number = input("Enter next number for calculation: ")
+                        if self.choice == "yes":
 
-                        self.numbersint = int(number)
-
-                        self.number.append(self.numbersint)
-
-                        self.choiceloop = input ("if you'd like to make the calculation type 'yes' if you would like to continue adding to operation type 'continue': ")
-
-                        if self.choiceloop == "yes":
                             self.exitinput = True
+
                             break
 
-                        if self.choiceloop == "continue":
-
-                            for sn in range (len(self.number)):
-
-                                self.parts.append(str(self.number[sn]))
-
-                                self.parts.append(self.operation[sn])
-
-                            print(" ".join(self.parts))
-
+                           
 
 
                                   
